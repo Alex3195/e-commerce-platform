@@ -1,0 +1,9 @@
+rootProject.name = 'ecommerce-platform'
+
+include 'discovery-service'
+include 'api-gateway'
+include 'user-service'
+include 'product-service'
+include 'order-service'
+include 'cart-service'
+include 'analytics-service'
