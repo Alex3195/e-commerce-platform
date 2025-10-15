@@ -7,9 +7,35 @@
         <processorPath useClasspath="false">
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.40/398c6d2d7c42c96b65e78d2ddc9be0058c163453/lombok-1.18.40.jar" />
         </processorPath>
-        <module name="UserService.main" />
+        <module name="user-service.main" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="AnalyticsService" target="21" />
+      <module name="AnalyticsService.main" target="21" />
+      <module name="AnalyticsService.test" target="21" />
+      <module name="APIGateway" target="21" />
+      <module name="APIGateway.main" target="21" />
+      <module name="APIGateway.test" target="21" />
+      <module name="CartService" target="21" />
+      <module name="CartService.main" target="21" />
+      <module name="CartService.test" target="21" />
+      <module name="ConfigServer" target="21" />
+      <module name="ConfigServer.main" target="21" />
+      <module name="ConfigServer.test" target="21" />
+      <module name="DiscoveryServer" target="21" />
+      <module name="DiscoveryServer.main" target="21" />
+      <module name="DiscoveryServer.test" target="21" />
+      <module name="OrderService" target="21" />
+      <module name="OrderService.main" target="21" />
+      <module name="OrderService.test" target="21" />
+      <module name="ProductService" target="21" />
+      <module name="ProductService.main" target="21" />
+      <module name="ProductService.test" target="21" />
+      <module name="UserService" target="21" />
+      <module name="UserService.main" target="21" />
+      <module name="UserService.test" target="21" />
+    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
@@ -37,6 +63,30 @@
       <module name="UserService" options="-parameters" />
       <module name="UserService.main" options="-parameters" />
       <module name="UserService.test" options="-parameters" />
+      <module name="analytics-service" options="-parameters" />
+      <module name="analytics-service.main" options="-parameters" />
+      <module name="analytics-service.test" options="-parameters" />
+      <module name="api-gateway" options="-parameters" />
+      <module name="api-gateway.main" options="-parameters" />
+      <module name="api-gateway.test" options="-parameters" />
+      <module name="cart-service" options="-parameters" />
+      <module name="cart-service.main" options="-parameters" />
+      <module name="cart-service.test" options="-parameters" />
+      <module name="config-server" options="-parameters" />
+      <module name="config-server.main" options="-parameters" />
+      <module name="config-server.test" options="-parameters" />
+      <module name="discovery-server" options="-parameters" />
+      <module name="discovery-server.main" options="-parameters" />
+      <module name="discovery-server.test" options="-parameters" />
+      <module name="order-service" options="-parameters" />
+      <module name="order-service.main" options="-parameters" />
+      <module name="order-service.test" options="-parameters" />
+      <module name="product-service" options="-parameters" />
+      <module name="product-service.main" options="-parameters" />
+      <module name="product-service.test" options="-parameters" />
+      <module name="user-service" options="-parameters" />
+      <module name="user-service.main" options="-parameters" />
+      <module name="user-service.test" options="-parameters" />
     </option>
   </component>
 </project>
